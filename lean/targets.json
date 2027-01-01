@@ -12,22 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "1ca9ddce5d491ec62e1c6fdf34d96abd1669b7f38b5892754e3d7ab4802ddcfa",
-      "source": {
-        "revision": "66de88e8e0f773301a692a5520042d3bf06cbc8d",
-        "path": "README.md",
-        "sha256": "62a42894c5c32ea4d3c6337b4d64dce900d4ae748c4660cc8a2af9fe5753bd80",
-        "authors": [
-          "O. V. Borodin",
-          "D. G. Fon-Der Flaass",
-          "A. V. Kostochka",
-          "A. Raspaud",
-          "E. Sopena"
-        ],
-        "locator": "Open Problem Garden 46940, highlighted conjecture",
-        "prior_credit": "The Garden attributes the conjecture to Borodin, Fon-Der Flaass, Kostochka, Raspaud and Sopena. Postle, Smith-Roberge and Vicenzo restate it on page three."
-      },
       "reading": {
         "en": {
           "statement": "For every finite simple planar graph and every assignment of a list of five distinct colors to each vertex, is there a proper vertex coloring from these lists in which each cycle uses at least three colors?",
@@ -39,7 +23,47 @@
           "title": "平面图的无圈五列表着色猜想",
           "value": "问题在于能否同时满足平面图两条最佳着色定理的要求。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty graph has the empty coloring. Isolated vertices may take any allowed color. Forests have no cycle condition to check.",
+        "correspondence": {
+          "conclusion": "The question asks whether two sharp planar coloring results can be achieved simultaneously.",
+          "correspondence": "Arcs are indexed by ordered pairs. Either direction gives a drawing of each undirected edge, and the intersection condition applies to distinct undirected edges. Only finitely many colors occur in lists on a finite graph, so natural numbers suffice as labels. Exact list size gives the same condition as a lower bound on size by restricting larger lists. A cycle using at most two colors lies in one of the induced subgraphs, and every cycle of such a subgraph uses at most two colors.",
+          "definitions": "Graphs are finite, undirected and simple. A planar drawing has distinct vertex points and simple edge arcs whose interiors meet no vertex or other edge. Adjacent vertices must receive different colors. Lists are sets of distinct colors. Different vertices may have different lists. Acyclic means that every pair of colors induces a forest.",
+          "hypotheses": "All finite simple planar graphs, including disconnected graphs.",
+          "reviewer": "site-review-LfztuZdQE5k6jvicfP6zUhmFgV9qVTjoZ3gXW8BuEa0",
+          "scope": "The empty graph has the empty coloring. Isolated vertices may take any allowed color. Forests have no cycle condition to check.",
+          "source_statement": "For every finite simple planar graph and every assignment of a list of five distinct colors to each vertex, is there a proper vertex coloring from these lists in which each cycle uses at least three colors?"
+        },
+        "dependencies": "SimpleGraph, finite vertex types, continuous injective arcs in the real plane, and natural number color labels. The induced two-color subgraphs use SimpleGraph.IsAcyclic.",
+        "domains": "All finite simple planar graphs, including disconnected graphs.",
+        "evidence": {
+          "audit_sha256": "f1f2b2a55b9484bff9dac1dc5af2bd5193f719bfd2134c2b356415e3c4c357cd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7a670998cebb6280525b021b6f99834de8697d35ad3c43e1b1a153e7a258bfea"
+        },
+        "nonvacuity": "A single edge admits a drawing by a line segment. Its two vertices can receive distinct colors even if their lists coincide.",
+        "preparer": "site-publication-66de88e8e0f773301a692a5520042d3bf06cbc8d",
+        "reviewer": "site-review-LfztuZdQE5k6jvicfP6zUhmFgV9qVTjoZ3gXW8BuEa0",
+        "source_sha256": "62a42894c5c32ea4d3c6337b4d64dce900d4ae748c4660cc8a2af9fe5753bd80",
+        "target_digest": "1ca9ddce5d491ec62e1c6fdf34d96abd1669b7f38b5892754e3d7ab4802ddcfa"
+      },
+      "source": {
+        "authors": [
+          "O. V. Borodin",
+          "D. G. Fon-Der Flaass",
+          "A. V. Kostochka",
+          "A. Raspaud",
+          "E. Sopena"
+        ],
+        "locator": "Open Problem Garden 46940, highlighted conjecture",
+        "path": "README.md",
+        "prior_credit": "The Garden attributes the conjecture to Borodin, Fon-Der Flaass, Kostochka, Raspaud and Sopena. Postle, Smith-Roberge and Vicenzo restate it on page three.",
+        "revision": "66de88e8e0f773301a692a5520042d3bf06cbc8d",
+        "sha256": "62a42894c5c32ea4d3c6337b4d64dce900d4ae748c4660cc8a2af9fe5753bd80"
+      },
+      "state": "ready",
+      "target_digest": "1ca9ddce5d491ec62e1c6fdf34d96abd1669b7f38b5892754e3d7ab4802ddcfa"
     }
   }
 }
