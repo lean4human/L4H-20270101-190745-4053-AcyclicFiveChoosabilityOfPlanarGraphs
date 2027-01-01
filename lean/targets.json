@@ -9,5 +9,37 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-190745-4053-AcyclicFiveChoosabilityOfPlanarGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1ca9ddce5d491ec62e1c6fdf34d96abd1669b7f38b5892754e3d7ab4802ddcfa",
+      "source": {
+        "revision": "66de88e8e0f773301a692a5520042d3bf06cbc8d",
+        "path": "README.md",
+        "sha256": "62a42894c5c32ea4d3c6337b4d64dce900d4ae748c4660cc8a2af9fe5753bd80",
+        "authors": [
+          "O. V. Borodin",
+          "D. G. Fon-Der Flaass",
+          "A. V. Kostochka",
+          "A. Raspaud",
+          "E. Sopena"
+        ],
+        "locator": "Open Problem Garden 46940, highlighted conjecture",
+        "prior_credit": "The Garden attributes the conjecture to Borodin, Fon-Der Flaass, Kostochka, Raspaud and Sopena. Postle, Smith-Roberge and Vicenzo restate it on page three."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every finite simple planar graph and every assignment of a list of five distinct colors to each vertex, is there a proper vertex coloring from these lists in which each cycle uses at least three colors?",
+          "title": "Acyclic list coloring of planar graphs from lists of size five",
+          "value": "The question asks whether two sharp planar coloring results can be achieved simultaneously."
+        },
+        "zh": {
+          "statement": "给定任意有限简单平面图，并给每个顶点任意指定五种不同的可选颜色。能否从各自的列表中给每个顶点选一种颜色，使相邻顶点颜色不同，且每个圈都用到至少三种颜色？",
+          "title": "平面图的无圈五列表着色猜想",
+          "value": "问题在于能否同时满足平面图两条最佳着色定理的要求。"
+        }
+      }
+    }
+  }
 }
